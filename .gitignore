@@ -1,0 +1,15 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+src-tauri/target/
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs, environment & OS files
+*.log
+.env
+.env.*
+.DS_Store
